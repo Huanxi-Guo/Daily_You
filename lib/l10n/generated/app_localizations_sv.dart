@@ -9,7 +9,7 @@ class AppLocalizationsSv extends AppLocalizations {
   AppLocalizationsSv([String locale = 'sv']) : super(locale);
 
   @override
-  String get appTitle => 'Daily You';
+  String get appTitle => 'Day Ledger';
 
   @override
   String get dailyReminderTitle => 'Dags att skriva dagbok!';
@@ -382,7 +382,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get databaseNewerErrorDescription =>
-      'En nyare version av Daily You har sparat dina data. Den här versionen kan inte öppna dem på ett säkert sätt. Uppdatera appen för att fortsätta.';
+      'En nyare version av Day Ledger har sparat dina data. Den här versionen kan inte öppna dem på ett säkert sätt. Uppdatera appen för att fortsätta.';
 
   @override
   String get errorReport => 'Rapportera problemet';
@@ -895,7 +895,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get welcomeLogBodyText =>
-      '## Välkommen till Daily You\n\n> Varje dag är värd att minnas. Spara ett minne från i dag!\n\n**Daily You** är gratis, har [öppen källkod](https://github.com/Demizo/Daily_You) och får stöd av sina användare. Appen bygger på tanken att din dagbok ska tillhöra dig.\n\n- Ingen reklam\n- Inga låsta funktioner\n- Ingen spårning eller datainsamling\n\nI **Daily You** har du en plats _helt för dig själv_, vare sig du vill skriva dagbok, tänka tillbaka på dagen eller bara anteckna vad som fick dig att le.';
+      '## Välkommen till Day Ledger\n\n> Varje dag är värd att minnas. Spara ett minne från i dag!\n\n**Day Ledger** är gratis, har [öppen källkod](https://github.com/Demizo/Daily_You) och får stöd av sina användare. Appen bygger på tanken att din dagbok ska tillhöra dig.\n\n- Ingen reklam\n- Inga låsta funktioner\n- Ingen spårning eller datainsamling\n\nI **Day Ledger** har du en plats _helt för dig själv_, vare sig du vill skriva dagbok, tänka tillbaka på dagen eller bara anteckna vad som fick dig att le.';
 
   @override
   String get settingsStorageTitle => 'Lagring och synkronisering';
@@ -1106,7 +1106,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Andra appars format kanske inte stöder alla funktioner. Rapportera gärna problem, eftersom formaten kan ändras. Dina befintliga anteckningar påverkas inte.';
 
   @override
-  String get formatDailyYouJson => 'Daily You (JSON)';
+  String get formatDailyYouJson => 'Day Ledger (JSON)';
 
   @override
   String get formatDaybook => 'Daybook';
@@ -1196,7 +1196,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get settingsSecurityPasswordWarning =>
-      'Om du glömmer lösenordet kan du inte öppna Daily You.';
+      'Om du glömmer lösenordet kan du inte öppna Day Ledger.';
 
   @override
   String get requiredPrompt => 'Obligatoriskt';
@@ -1232,7 +1232,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get settingsConsiderSupporting => 'Stöd gärna projektet';
 
   @override
-  String get supportBannerOpenSourceTitle => 'Daily You har öppen källkod';
+  String get supportBannerOpenSourceTitle => 'Day Ledger har öppen källkod';
 
   @override
   String get supportBannerFeedbackPrompt => 'Lämna synpunkter';
@@ -1395,7 +1395,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Du kan ändra de här valen senare i inställningarna.';
 
   @override
-  String get onboardingWelcomeTitle => 'Välkommen till Daily You';
+  String get onboardingWelcomeTitle => 'Välkommen till Day Ledger';
 
   @override
   String get onboardingWelcomeDescription => 'Varje dag är värd att minnas.';

@@ -1,5 +1,5 @@
 name: daily_you
-description: Every day is worth remembering...
+description: Day Ledger, an unofficial iOS port modified from Daily You.
 publish_to: 'none'
 version: 3.11.1+3011001
 
@@ -100,8 +100,8 @@ flutter:
   uses-material-design: true
   assets:
     - assets/daily_you_First_Steps.webp
+    - assets/day_ledger_icon.png
     - assets/icons/
-    - assets/logo_mark.svg
   shaders:
     - shaders/mood_burst.frag
 
@@ -117,8 +117,8 @@ icons_launcher:
       adaptive_round_image: "assets/logo_round.png"
       adaptive_monochrome_image: "assets/logo_monochrome.png"
     ios:
-      enable: false
-      image_path: "assets/logo_rectangle.png"
+      enable: true
+      image_path: "assets/day_ledger_icon.png"
     macos:
       enable: false
       image_path: "assets/logo_border.png"

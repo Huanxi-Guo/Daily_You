@@ -167,7 +167,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
-  /// **'Daily You'**
+  /// **'Day Ledger'**
   String get appTitle;
 
   /// No description provided for @dailyReminderTitle.
@@ -623,7 +623,7 @@ abstract class AppLocalizations {
   /// No description provided for @databaseNewerErrorDescription.
   ///
   /// In en, this message translates to:
-  /// **'Your data was saved by a newer version of Daily You. This version can\'t open it safely. Update the app to continue.'**
+  /// **'Your data was saved by a newer version of Day Ledger. This version can\'t open it safely. Update the app to continue.'**
   String get databaseNewerErrorDescription;
 
   /// No description provided for @errorReport.
@@ -1499,7 +1499,7 @@ abstract class AppLocalizations {
   /// No description provided for @welcomeLogBodyText.
   ///
   /// In en, this message translates to:
-  /// **'## Welcome to Daily You\n\n> Every day is worth remembering, capture it!\n\n**Daily You** is free, [open source](https://github.com/Demizo/Daily_You), and community supported. Built around the belief that your diary should be yours, not a product:\n\n- No ads\n- No locked features\n- No tracking or data collection\n\nWhether you\'re journaling, reflecting, or just noting what made you smile, **Daily You** gives you a private space that\'s _truly your own_.'**
+  /// **'## Welcome to Day Ledger\n\n> Every day is worth remembering, capture it!\n\n**Day Ledger** is free, [open source](https://github.com/Demizo/Daily_You), and community supported. Built around the belief that your diary should be yours, not a product:\n\n- No ads\n- No locked features\n- No tracking or data collection\n\nWhether you\'re journaling, reflecting, or just noting what made you smile, **Day Ledger** gives you a private space that\'s _truly your own_.'**
   String get welcomeLogBodyText;
 
   /// No description provided for @settingsStorageTitle.
@@ -1871,7 +1871,7 @@ abstract class AppLocalizations {
   /// No description provided for @formatDailyYouJson.
   ///
   /// In en, this message translates to:
-  /// **'Daily You (JSON)'**
+  /// **'Day Ledger (JSON)'**
   String get formatDailyYouJson;
 
   /// No description provided for @formatDaybook.
@@ -2039,7 +2039,7 @@ abstract class AppLocalizations {
   /// Warning shown above the password fields when setting a password, explaining that a forgotten password locks the user out
   ///
   /// In en, this message translates to:
-  /// **'If you forget it, you won\'t be able to open Daily You.'**
+  /// **'If you forget it, you won\'t be able to open Day Ledger.'**
   String get settingsSecurityPasswordWarning;
 
   /// No description provided for @requiredPrompt.
@@ -2111,7 +2111,7 @@ abstract class AppLocalizations {
   /// No description provided for @supportBannerOpenSourceTitle.
   ///
   /// In en, this message translates to:
-  /// **'Daily You is open-source'**
+  /// **'Day Ledger is open-source'**
   String get supportBannerOpenSourceTitle;
 
   /// No description provided for @supportBannerFeedbackPrompt.
@@ -2357,7 +2357,7 @@ abstract class AppLocalizations {
   /// Title of the first onboarding step
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Daily You'**
+  /// **'Welcome to Day Ledger'**
   String get onboardingWelcomeTitle;
 
   /// Description under the title of the first onboarding step

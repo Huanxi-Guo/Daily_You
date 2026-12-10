@@ -7,7 +7,6 @@ import 'dart:math' as math;
 import 'package:daily_you/models/mood_scale_level.dart';
 import 'package:daily_you/models/mood_scale_preset.dart';
 import 'package:daily_you/widgets/mood_scale_glyph.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
 class _ClusterBubble {
@@ -47,7 +46,6 @@ class WelcomeIllustration extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
     return Center(
       child: AspectRatio(
         aspectRatio: _aspectRatio,
@@ -59,12 +57,14 @@ class WelcomeIllustration extends StatelessWidget {
             children: [
               const _IllustrationHalo(),
               ExcludeSemantics(
-                child: SvgPicture.asset(
-                  'assets/logo_mark.svg',
-                  width: width * _logoWidth,
-                  fit: BoxFit.contain,
-                  colorFilter:
-                      ColorFilter.mode(colorScheme.primary, BlendMode.srcIn),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(width * 0.08),
+                  child: Image.asset(
+                    'assets/day_ledger_icon.png',
+                    width: width * _logoWidth,
+                    height: width * _logoWidth,
+                    fit: BoxFit.cover,
+                  ),
                 ),
               ),
               for (final (index, bubble) in _bubbles.indexed)

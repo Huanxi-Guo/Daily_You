@@ -214,7 +214,9 @@ class _HomePageState extends State<HomePage>
 
   Future<void> _openFlashback(Flashback flashback) async {
     if (flashback.isMultiEntry && flashback.isOnThisDay) {
-      await NotificationManager.instance.dismissOnThisDayNotification();
+      if (Platform.isAndroid) {
+        await NotificationManager.instance.dismissOnThisDayNotification();
+      }
       await _openOnThisDayTimeline(DateTime.now());
     } else if (flashback.isMultiEntry) {
       final flashbackEntryIds =

@@ -1,0 +1,59 @@
+name: Build unsigned iOS IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - ios-port
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.4'
+          channel: stable
+          cache: true
+
+      - name: Resolve Dart and Flutter packages
+        run: |
+          flutter --version
+          flutter pub get
+          flutter gen-l10n
+
+      - name: Generate Day Ledger app icons
+        run: dart run icons_launcher:create
+
+      - name: Install iOS pods
+        run: pod install --repo-update
+        working-directory: ios
+
+      - name: Build unsigned iOS app
+        run: flutter build ios --release --no-codesign
+
+      - name: Package unsigned IPA
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts/Payload
+          cp -R build/ios/iphoneos/Runner.app artifacts/Payload/DayLedger.app
+          cd artifacts
+          ditto -c -k --sequesterRsrc --keepParent Payload Day-Ledger-v3.11.1-unsigned.ipa
+          shasum -a 256 Day-Ledger-v3.11.1-unsigned.ipa > Day-Ledger-v3.11.1-unsigned.ipa.sha256
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Day-Ledger-v3.11.1-unsigned
+          path: |
+            artifacts/Day-Ledger-v3.11.1-unsigned.ipa
+            artifacts/Day-Ledger-v3.11.1-unsigned.ipa.sha256
+          if-no-files-found: error
+          retention-days: 14

@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Response Test</string>
+	<string>Day Ledger</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -13,7 +13,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>daily_you</string>
+	<string>Day Ledger</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -24,6 +24,16 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Day Ledger uses the camera only when you choose to add a photo or video to a journal entry.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Day Ledger uses Face ID only when you enable biometric app lock.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Day Ledger uses the microphone only when you choose to record audio for a journal entry.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Day Ledger saves media to your photo library only when you request an export.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Day Ledger accesses your photo library only when you choose media to attach to a journal entry.</string>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIMainStoryboardFile</key>

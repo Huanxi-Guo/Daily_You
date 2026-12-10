@@ -9,7 +9,7 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appTitle => 'Daily You';
+  String get appTitle => 'Day Ledger';
 
   @override
   String get dailyReminderTitle => '记得留下今日日迹！';
@@ -378,7 +378,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get databaseNewerErrorDescription =>
-      '您的数据已由更新版本的 Daily You 保存。此版本无法安全打开该数据。请更新应用以继续。';
+      '您的数据已由更新版本的 Day Ledger 保存。此版本无法安全打开该数据。请更新应用以继续。';
 
   @override
   String get errorReport => '报告问题';
@@ -882,7 +882,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get welcomeLogBodyText =>
-      '## 欢迎使用 Daily You\n\n> 每一天都值得被记住、捕捉下来！\n\n**Daily You** 是免费的、[开源](https://github.com/Demizo/Daily_You)的，并由社区支持。建立在「你的日记应该属于你，而不是某个产品」这样的理念之上：\n\n- 无广告\n- 无锁定功能\n- 无追踪或资料收集\n\n无论你是在写日记、反思，或者只是记录让你开心的瞬间，**Daily You** 都为你提供一个_真正属于你_的私密空间。';
+      '## 欢迎使用 Day Ledger\n\n> 每一天都值得被记住、捕捉下来！\n\n**Day Ledger** 是免费的、[开源](https://github.com/Demizo/Daily_You)的，并由社区支持。建立在「你的日记应该属于你，而不是某个产品」这样的理念之上：\n\n- 无广告\n- 无锁定功能\n- 无追踪或资料收集\n\n无论你是在写日记、反思，或者只是记录让你开心的瞬间，**Day Ledger** 都为你提供一个_真正属于你_的私密空间。';
 
   @override
   String get settingsStorageTitle => '存储与同步';
@@ -1086,7 +1086,7 @@ class AppLocalizationsZh extends AppLocalizations {
       '其他应用的格式可能无法支持所有功能。若遇到任何问题请及时反馈，因为第三方格式可能随时发生变化。不过这一点不会影响现有的日迹！';
 
   @override
-  String get formatDailyYouJson => 'Daily You (JSON)';
+  String get formatDailyYouJson => 'Day Ledger (JSON)';
 
   @override
   String get formatDaybook => 'Daybook';
@@ -1172,7 +1172,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsSecurityPasswordsDoNotMatch => '密码不相符';
 
   @override
-  String get settingsSecurityPasswordWarning => '如果你忘记了密码，你将无法打开 Daily You。';
+  String get settingsSecurityPasswordWarning => '如果你忘记了密码，你将无法打开 Day Ledger。';
 
   @override
   String get requiredPrompt => '请输入密码';
@@ -1208,7 +1208,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsConsiderSupporting => '考虑支持';
 
   @override
-  String get supportBannerOpenSourceTitle => 'Daily You 是开源的';
+  String get supportBannerOpenSourceTitle => 'Day Ledger 是开源的';
 
   @override
   String get supportBannerFeedbackPrompt => '留下你的意见';
@@ -1365,7 +1365,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingStorageNote => '你之后可以在设置中更改这些选项。';
 
   @override
-  String get onboardingWelcomeTitle => '欢迎来到 Daily You';
+  String get onboardingWelcomeTitle => '欢迎来到 Day Ledger';
 
   @override
   String get onboardingWelcomeDescription => '每一天都值得留下痕迹。';
@@ -1391,7 +1391,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   AppLocalizationsZhHant() : super('zh_Hant');
 
   @override
-  String get appTitle => 'Daily You';
+  String get appTitle => 'Day Ledger';
 
   @override
   String get dailyReminderTitle => '記錄今天！';
@@ -1760,7 +1760,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get databaseNewerErrorDescription =>
-      '您的資料由較新版本的 Daily You 儲存，此版本無法安全地開啟它。請更新應用程式以繼續。';
+      '您的資料由較新版本的 Day Ledger 儲存，此版本無法安全地開啟它。請更新應用程式以繼續。';
 
   @override
   String get errorReport => '報告問題';
@@ -2265,7 +2265,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get welcomeLogBodyText =>
-      '## 歡迎使用 Daily You\n\n> 每一天都值得被記住、被捕捉下來！\n\n**Daily You** 是免費的、[開源](https://github.com/Demizo/Daily_You)的，並由社群支援。建立在「你的日記應該屬於你，而不是某個產品」這樣的信念之上：\n\n- 無廣告\n- 無鎖定功能\n- 無追蹤或資料蒐集\n\n無論你是在寫日誌、反思，還是只是記錄讓你微笑的事，**Daily You** 都為你提供一個_真正屬於你_的私密空間。';
+      '## 歡迎使用 Day Ledger\n\n> 每一天都值得被記住、被捕捉下來！\n\n**Day Ledger** 是免費的、[開源](https://github.com/Demizo/Daily_You)的，並由社群支援。建立在「你的日記應該屬於你，而不是某個產品」這樣的信念之上：\n\n- 無廣告\n- 無鎖定功能\n- 無追蹤或資料蒐集\n\n無論你是在寫日誌、反思，還是只是記錄讓你微笑的事，**Day Ledger** 都為你提供一個_真正屬於你_的私密空間。';
 
   @override
   String get settingsStorageTitle => '存儲與同步';
@@ -2534,7 +2534,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get settingsSecurityPasswordsDoNotMatch => '密碼不相符';
 
   @override
-  String get settingsSecurityPasswordWarning => '如果你忘記了，就無法打開 Daily You。';
+  String get settingsSecurityPasswordWarning => '如果你忘記了，就無法打開 Day Ledger。';
 
   @override
   String get requiredPrompt => '必填';
@@ -2570,7 +2570,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get settingsConsiderSupporting => '考慮支持';
 
   @override
-  String get supportBannerOpenSourceTitle => 'Daily You 是開源的';
+  String get supportBannerOpenSourceTitle => 'Day Ledger 是開源的';
 
   @override
   String get supportBannerFeedbackPrompt => '分享您的回饋';
@@ -2727,7 +2727,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get onboardingStorageNote => '您可以稍後於設定中更改。';
 
   @override
-  String get onboardingWelcomeTitle => '歡迎來到 Daily You';
+  String get onboardingWelcomeTitle => '歡迎來到 Day Ledger';
 
   @override
   String get onboardingWelcomeDescription => '每一天都值得被記住。';

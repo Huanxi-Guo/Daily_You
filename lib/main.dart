@@ -223,8 +223,8 @@ void main() async {
   if (Platform.isLinux || Platform.isWindows) {
     // Initialize FFI
     sqfliteFfiInit();
+    databaseFactory = databaseFactoryFfi;
   }
-  databaseFactory = databaseFactoryFfi;
   WidgetsFlutterBinding.ensureInitialized();
   VideoPlayerMediaKit.ensureInitialized(linux: true, windows: true);
   JustAudioMediaKit.ensureInitialized(linux: true, windows: true);
@@ -522,7 +522,7 @@ class _MainAppState extends State<MainApp> {
             child: MaterialApp(
                 onGenerateTitle: (context) =>
                     AppLocalizations.of(context)!.appTitle,
-                title: 'Daily You',
+                title: 'Day Ledger',
                 themeMode: themeModeProvider.themeMode,
                 debugShowCheckedModeBanner: false,
                 localizationsDelegates: <LocalizationsDelegate<dynamic>>[

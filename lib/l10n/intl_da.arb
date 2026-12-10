@@ -172,7 +172,7 @@
     },
     "databaseMigrationErrorTitle": "Kunne ikke flytte dine data",
     "databaseNewerErrorTitle": "Opdatering påkrævet",
-    "databaseNewerErrorDescription": "Dine data blev gemt af en nyere version af Daily You. Denne version kan ikke åbne den sikkert. Opdater app'en for at fortsætte.",
+    "databaseNewerErrorDescription": "Dine data blev gemt af en nyere version af Day Ledger. Denne version kan ikke åbne den sikkert. Opdater app'en for at fortsætte.",
     "errorReport": "Rapporter fejl",
     "deleteAttachmentTitle": "Slet vedhæftet fil",
     "deleteAttachmentDescription": "Vil du slette denne vedhæftede fil?",

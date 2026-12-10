@@ -130,7 +130,7 @@
     "databaseMigrationErrorDescription": "Dina anteckningar finns kvar, men det gick inte att flytta dem till appens lagringsutrymme.\n\nFörsök igen. Rapportera problemet om det kvarstår.",
     "databaseMigrationErrorRetry": "Försök igen",
     "databaseNewerErrorTitle": "Appen behöver uppdateras",
-    "databaseNewerErrorDescription": "En nyare version av Daily You har sparat dina data. Den här versionen kan inte öppna dem på ett säkert sätt. Uppdatera appen för att fortsätta.",
+    "databaseNewerErrorDescription": "En nyare version av Day Ledger har sparat dina data. Den här versionen kan inte öppna dem på ett säkert sätt. Uppdatera appen för att fortsätta.",
     "errorReport": "Rapportera problemet",
     "lastModified": "Senast ändrad",
     "writeSomethingHint": "Skriv något…",
@@ -335,7 +335,7 @@
     "tagTiredName": "Trött",
     "tagAnxiousName": "Orolig",
     "tagAnnoyedName": "Irriterad",
-    "welcomeLogBodyText": "## Välkommen till Daily You\n\n> Varje dag är värd att minnas. Spara ett minne från i dag!\n\n**Daily You** är gratis, har [öppen källkod](https://github.com/Demizo/Daily_You) och får stöd av sina användare. Appen bygger på tanken att din dagbok ska tillhöra dig.\n\n- Ingen reklam\n- Inga låsta funktioner\n- Ingen spårning eller datainsamling\n\nI **Daily You** har du en plats _helt för dig själv_, vare sig du vill skriva dagbok, tänka tillbaka på dagen eller bara anteckna vad som fick dig att le.",
+    "welcomeLogBodyText": "## Välkommen till Day Ledger\n\n> Varje dag är värd att minnas. Spara ett minne från i dag!\n\n**Day Ledger** är gratis, har [öppen källkod](https://github.com/Demizo/Daily_You) och får stöd av sina användare. Appen bygger på tanken att din dagbok ska tillhöra dig.\n\n- Ingen reklam\n- Inga låsta funktioner\n- Ingen spårning eller datainsamling\n\nI **Day Ledger** har du en plats _helt för dig själv_, vare sig du vill skriva dagbok, tänka tillbaka på dagen eller bara anteckna vad som fick dig att le.",
     "settingsStorageTitle": "Lagring och synkronisering",
     "settingsMediaQualityTitle": "Mediekvalitet",
     "imageQualityHigh": "Hög",
@@ -406,7 +406,7 @@
     "settingsSecurityOldPassword": "Nuvarande lösenord",
     "settingsSecurityIncorrectPassword": "Fel lösenord",
     "settingsSecurityPasswordsDoNotMatch": "Lösenorden stämmer inte överens",
-    "settingsSecurityPasswordWarning": "Om du glömmer lösenordet kan du inte öppna Daily You.",
+    "settingsSecurityPasswordWarning": "Om du glömmer lösenordet kan du inte öppna Day Ledger.",
     "@settingsSecurityPasswordWarning": {
         "description": "Warning shown above the password fields when setting a password, explaining that a forgotten password locks the user out"
     },
@@ -421,7 +421,7 @@
     "settingsOpenSourceLicenses": "Licenser för öppen källkod",
     "settingsMadeWithLove": "Skapad med ❤️",
     "settingsConsiderSupporting": "Stöd gärna projektet",
-    "supportBannerOpenSourceTitle": "Daily You har öppen källkod",
+    "supportBannerOpenSourceTitle": "Day Ledger har öppen källkod",
     "supportBannerFeedbackPrompt": "Lämna synpunkter",
     "imagesTitle": "Bilder",
     "audioTitle": "Ljud",
@@ -521,7 +521,7 @@
     "@onboardingStorageNote": {
         "description": "Description under the title of the onboarding storage step, noting the choices can be changed later in settings"
     },
-    "onboardingWelcomeTitle": "Välkommen till Daily You",
+    "onboardingWelcomeTitle": "Välkommen till Day Ledger",
     "@onboardingWelcomeTitle": {
         "description": "Title of the first onboarding step"
     },

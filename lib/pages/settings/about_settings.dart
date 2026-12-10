@@ -25,6 +25,15 @@ class AboutSettings extends StatelessWidget {
     return SettingsPageScaffold(
       title: l10n.settingsAboutTitle,
       children: [
+        SegmentedGroup(emphasized: true, children: [
+          SettingsActionRow(
+            icon: Icons.info_outline_rounded,
+            title: "Unofficial iOS port",
+            subtitle:
+                "Day Ledger is modified from Daily You by Demizo and is not an official Daily You app.",
+            onTap: () => _open(Uri.https("github.com", "/Demizo/Daily_You")),
+          ),
+        ]),
         SegmentedGroup(children: [
           SettingsActionRow(
             icon: Icons.info_rounded,

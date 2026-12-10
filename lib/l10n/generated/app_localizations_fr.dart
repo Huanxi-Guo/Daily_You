@@ -9,7 +9,7 @@ class AppLocalizationsFr extends AppLocalizations {
   AppLocalizationsFr([String locale = 'fr']) : super(locale);
 
   @override
-  String get appTitle => 'Daily You';
+  String get appTitle => 'Day Ledger';
 
   @override
   String get dailyReminderTitle => 'Notez votre journée !';
@@ -382,7 +382,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get databaseNewerErrorDescription =>
-      'Vos données ont été enregistrées avec une version plus récente de Daily You. Cette version ne peut pas les ouvrir en toute sécurité. Mettez l’application à jour pour continuer.';
+      'Vos données ont été enregistrées avec une version plus récente de Day Ledger. Cette version ne peut pas les ouvrir en toute sécurité. Mettez l’application à jour pour continuer.';
 
   @override
   String get errorReport => 'Signaler un problème';
@@ -898,7 +898,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get welcomeLogBodyText =>
-      '## Bienvenue dans Daily You\n\n> Chaque jour mérite qu\'on s\'en souvienne, immortalisez-le !\n\n**Daily You** est gratuit, [open source](https://github.com/Demizo/Daily_You) et soutenu par la communauté. Conçu avec la conviction que votre journal doit vous appartenir, et non être un produit :\n\n- Aucune publicité\n- Aucune fonctionnalité verrouillée\n- Aucun suivi ni collecte de données\n\nQue vous teniez un journal, que vous fassiez de l\'introspection ou que vous notiez simplement ce qui vous a fait sourire, **Daily You** vous offre un espace privé qui est _vraiment le vôtre_.';
+      '## Bienvenue dans Day Ledger\n\n> Chaque jour mérite qu\'on s\'en souvienne, immortalisez-le !\n\n**Day Ledger** est gratuit, [open source](https://github.com/Demizo/Daily_You) et soutenu par la communauté. Conçu avec la conviction que votre journal doit vous appartenir, et non être un produit :\n\n- Aucune publicité\n- Aucune fonctionnalité verrouillée\n- Aucun suivi ni collecte de données\n\nQue vous teniez un journal, que vous fassiez de l\'introspection ou que vous notiez simplement ce qui vous a fait sourire, **Day Ledger** vous offre un espace privé qui est _vraiment le vôtre_.';
 
   @override
   String get settingsStorageTitle => 'Stockage et synchronisation';
@@ -1113,7 +1113,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Le format d’un autre application peut ne pas prendre en charge toutes les fonctionnalités. Merci de signaler tout problème étant donné que les formats tiers peuvent changer avec le temps. Cela n’affectera pas les journaux existants !';
 
   @override
-  String get formatDailyYouJson => 'Daily You (JSON)';
+  String get formatDailyYouJson => 'Day Ledger (JSON)';
 
   @override
   String get formatDaybook => 'Daybook';
@@ -1203,7 +1203,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get settingsSecurityPasswordWarning =>
-      'If you forget it, you won\'t be able to open Daily You.';
+      'If you forget it, you won\'t be able to open Day Ledger.';
 
   @override
   String get requiredPrompt => 'Requis';
@@ -1239,7 +1239,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get settingsConsiderSupporting => 'pensez à soutenir';
 
   @override
-  String get supportBannerOpenSourceTitle => 'Daily You is open-source';
+  String get supportBannerOpenSourceTitle => 'Day Ledger is open-source';
 
   @override
   String get supportBannerFeedbackPrompt => 'Share your feedback';
@@ -1402,7 +1402,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get onboardingStorageNote => 'You can change these later in Settings.';
 
   @override
-  String get onboardingWelcomeTitle => 'Welcome to Daily You';
+  String get onboardingWelcomeTitle => 'Welcome to Day Ledger';
 
   @override
   String get onboardingWelcomeDescription => 'Every day is worth remembering.';

@@ -31,6 +31,8 @@ class DeviceInfoService {
       androidSdk = androidInfo.version.sdkInt;
       model = androidInfo.model;
       supportsBiometrics = await auth.canCheckBiometrics;
+    } else if (Platform.isIOS) {
+      supportsBiometrics = await auth.canCheckBiometrics;
     }
 
     supportsSecureStorage = await SecretStore.instance.isAvailable();
