@@ -6,9 +6,13 @@ on:
     branches:
       - ios-port
 
+concurrency:
+  group: build-ios-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
-    runs-on: macos-15-intel
+    runs-on: xcode-27
     timeout-minutes: 45
 
     steps:
